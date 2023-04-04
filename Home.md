@@ -1,4 +1,7 @@
-Welcome to the React.js wiki! 👏
+# Welcome to the React.js wiki! 👏
+```
+React 공부하면서 정리하였던 곳 입니다. 무엇보다 기록을 해놔야 나중에 찾아보기 쉽기도 하여 ····
+```
 
 ## 리엑트 왜 쓰는가?
 
